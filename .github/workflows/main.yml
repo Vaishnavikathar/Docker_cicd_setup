@@ -12,7 +12,7 @@ on:
 jobs:
   # Contains a single job called "build"
   build:
-    runs-on: ubuntu-latest
+    runs-on: self-hosted
     steps:
       - name: Hello testing print
         run: echo Hello, world!
